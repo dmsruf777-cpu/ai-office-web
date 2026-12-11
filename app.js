@@ -435,11 +435,13 @@
     });
 
     feed.textContent = "";
+    if (!visible.length) {
+      feed.appendChild(make("p", "empty", "아직 대화가 없어요. 아래에 주제를 적으면 회의가 시작돼요."));
+    }
     feed.appendChild(fragment);
     var restore = $("room-restore");
     var hasHidden = Object.keys(state.hidden).length > 0;
-    restore.hidden = !hasHidden;
-    $("room-status").textContent = state.tab === "room"
+    restore.hidden = !hasHidden;    $("room-status").textContent = state.tab === "room"
       ? (waiting ? "다음 답변을 기다려요" : "")
       : $("room-status").textContent;
 
