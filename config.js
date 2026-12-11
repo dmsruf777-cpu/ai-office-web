@@ -2,6 +2,6 @@
  * Google OAuth 클라이언트 ID와 Render 릴레이 주소 두 개만 채웁니다.
  */
 window.AI_OFFICE_CONFIG = {
-  GOOGLE_CLIENT_ID: "PUT_GOOGLE_CLIENT_ID_HERE",
-  RELAY_URL: "PUT_RENDER_URL_HERE"
+  GOOGLE_CLIENT_ID: "70299657691-r871h8de4eauqnu1khirqo34io6pj00v.apps.googleusercontent.com",
+  RELAY_URL: "https://ai-office-relay-24u9.onrender.com"
 };
