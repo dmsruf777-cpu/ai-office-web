@@ -409,7 +409,7 @@
         var max = item.max_turns || 1;
         if (turn === 1) {
           var card = make("div", "topic-card");
-          card.appendChild(make("b", null, "🗂 주제 · " + max + "턴 회의"));
+          card.appendChild(make("b", null, "📋 주제 · " + max + "턴 회의"));
           card.appendChild(make("span", null, item.topic || stripHeader(item.message)));
           fragment.appendChild(card);
         } else {
